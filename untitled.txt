@@ -1,0 +1,15 @@
+🎉 हो गया! मैंने आपके लिए ready-made folder (my-website.zip) बना दिया है जिसमें ये तीन files हैं:
+
+index.html
+
+style.css
+
+script.js
+
+
+👉 आप इस ZIP file को सीधे GitHub repository → Upload files में डालकर commit करें, और आपकी वेबसाइट तुरंत live हो जाएगी 🚀
+
+Download my-website.zip
+
+क्या आप चाहेंगे कि मैं आपको GitHub पर upload करने की screenshots वाली step-by-step guide भी बना दूँ?
+
